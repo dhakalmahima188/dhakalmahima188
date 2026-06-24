@@ -1,7 +1,8 @@
 
 
 ## Hey! I'm Mahima Dhakal.<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
-I’m currently working on NodeJs and ReactJs
+ I wander into new fields, connect the dots, and find joy in sharing what I discover.
+
 
 ### :fire: My Stats :<br/>
 <img src="https://komarev.com/ghpvc/?username=dhakalmahima188&style=flat-square&color=blue" alt=""/><br/>
