@@ -2,22 +2,29 @@
 <h1 align="center">Hey, I'm Mahima Dhakal 👋</h1>
 
 <p align="center">
-  <i>Curious by nature, an engineer by training, and always exploring something new.</i>
+  <i>Hopefully I can say curious by nature, an engineer by profession, and trying to explore something new.</i>
 </p>
 
 <p align="center">
   <a href="https://mahimadhakal18.com.np/">
     <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+  <a href="https://www.linkedin.com/in/mahima-dhakal18/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:dhakalmahima18@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=dhakalmahima188&style=for-the-badge&color=blue&label=Profile+Views"/>
 </p>
+
 ---
+
+<h3 align="center">👩‍💻 About Me</h3>
+
+<p align="center">
+  M.Sc. Data Science student at TU Dortmund University. Werkstudent at Volkswagen Infotainment and a Graduate Research Assistant in Virtual Machining and Research group
+</p>
 
 <h3 align="center">🧰 Tech Stack</h3>
 
