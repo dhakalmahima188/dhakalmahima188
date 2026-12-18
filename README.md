@@ -67,13 +67,11 @@
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dhakalmahima188&theme=react-dark&hide_border=true" alt="Contribution Graph"/>
-</p>
-
-<h3 align="center">🐍 Contribution Activity</h3>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dhakalmahima188/dhakalmahima188/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+  <img
+    width="95%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=dhakalmahima188&theme=github-compact&hide_border=true&area=true"
+    alt="GitHub Contribution Graph"
+  />
 </p>
 
 ---
@@ -81,5 +79,5 @@
 <p align="center">
   <i>Outside of work, you'll probably find me writing poetry, travelling, or exploring something new.</i>
   <br/><br/>
-  ⭐ Thanks for visiting! Feel free to explore my repositories.
+Thanks for visiting! Feel free to explore my repositories.
 </p>
