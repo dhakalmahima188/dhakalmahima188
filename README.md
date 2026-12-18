@@ -3,9 +3,7 @@
 
 <p align="center">
    <i>Hopefully I can say curious by nature, an engineer by profession, and trying to explore something new.</i>
-    M.Sc. Data Science student at TU Dortmund University, Germany.
-  <br/>
-  Working Student at Volkswagen Infotainment and Graduate Research Assistant
+      <br/>M.Sc. Data Science student at TU Dortmund University. Working Student at Volkswagen Infotainment and Graduate Research Assistant
   in the Virtual Machining Research Group.
 </p>
 
