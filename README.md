@@ -66,7 +66,5 @@
 ---
 
 <p align="center">
-  <i>Outside of work, you'll probably find me writing poetry, travelling, or exploring something new.</i>
-  <br/><br/>
-  Thanks for visiting! ⭐
-</p>
+  <i>Outside of work, you'll probably find me writing poetry, travelling, or exploring something new. <br/> Thanks for visiting! Feel free to explore my repositories.</i>
+<br/>
