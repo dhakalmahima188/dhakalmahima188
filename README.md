@@ -66,18 +66,19 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhakalmahima188&layout=compact&theme=calm&hide_border=true&langs_count=8" alt="Top Languages"/>
 </p>
 
+<h3 align="center">🐍 Contribution Activity</h3>
+
 <p align="center">
   <img
-    width="95%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=dhakalmahima188&theme=github-compact&hide_border=true&area=true"
-    alt="GitHub Contribution Graph"
+    src="https://raw.githubusercontent.com/dhakalmahima188/dhakalmahima188/output/github-contribution-grid-snake-dark.svg"
+    alt="Contribution Snake"
   />
 </p>
 
 ---
 
 <p align="center">
-  <i>Outside of work, you'll probably find me writing poetry, travelling, or exploring something new.</i>
-  <br/><br/>
-Thanks for visiting! Feel free to explore my repositories.
+  <i>Outside of work, you'll probably find me writing poetry, travelling, or exploring something new. <br/> Thanks for visiting! Feel free to explore my repositories.</i>
+<br/>
+
 </p>
