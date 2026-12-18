@@ -2,7 +2,7 @@
 <h1 align="center">Hey, I'm Mahima Dhakal 👋</h1>
 
 <p align="center">
-  <i>Hopefully I can say curious by nature, an engineer by profession, and trying to explore something new.</i>
+  <i>Curious by nature, an engineer by profession, and always exploring something new.</i>
 </p>
 
 <p align="center">
@@ -20,45 +20,43 @@
 
 ---
 
-<h3 align="center">👩‍💻 About Me</h3>
+<h3 align="center">About Me</h3>
 
 <p align="center">
-  M.Sc. Data Science student at TU Dortmund University. Werkstudent at Volkswagen Infotainment and a Graduate Research Assistant in Virtual Machining and Research group
-</p>
-
-<h3 align="center">🧰 Tech Stack</h3>
-
-<p align="center"><b>Languages</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,cpp,c,r,postgres&theme=dark"/>
-</p>
-
-<p align="center"><b>Machine Learning & Data Science</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow&theme=dark"/>
-</p>
-
-<p align="center"><b>Web & Frameworks</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,react,django,laravel&theme=dark"/>
-</p>
-
-<p align="center"><b>Cloud, Data & Infrastructure</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,cloudflare,docker,dynamodb,redis&theme=dark"/>
-</p>
-
-<p align="center"><b>Tools</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"/>
+  M.Sc. Data Science student at TU Dortmund University, Germany.
+  <br/>
+  Working Student at Volkswagen Infotainment and Graduate Research Assistant
+  in the Virtual Machining Research Group.
 </p>
 
 ---
 
-<h3 align="center">🔥 GitHub Stats</h3>
+<h3 align="center">Tech & Tools</h3>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=dhakalmahima188&theme=calm&hide_border=true" alt="GitHub Streak"/>
+  <sub>LANGUAGES & DEVELOPMENT</sub>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=python,js,cpp,c,r,nodejs,express,react,django,laravel&theme=dark"/>
+</p>
+
+<p align="center">
+  <sub>MACHINE LEARNING & DATA</sub>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,postgres,dynamodb,redis&theme=dark"/>
+</p>
+
+<p align="center">
+  <sub>CLOUD & DEVELOPER TOOLS</sub>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=aws,cloudflare,docker,git,github,vscode,postman&theme=dark"/>
+</p>
+
+---
+
+<h3 align="center">GitHub Activity</h3>
+
+<p align="center">
+  <img width="49%" src="https://streak-stats.demolab.com/?user=dhakalmahima188&theme=calm&hide_border=true" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
@@ -66,19 +64,16 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhakalmahima188&layout=compact&theme=calm&hide_border=true&langs_count=8" alt="Top Languages"/>
 </p>
 
-<h3 align="center">🐍 Contribution Activity</h3>
+<h3 align="center">Contribution Activity 🐍</h3>
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/dhakalmahima188/dhakalmahima188/output/github-contribution-grid-snake-dark.svg"
-    alt="Contribution Snake"
-  />
+  <img src="https://raw.githubusercontent.com/dhakalmahima188/dhakalmahima188/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
 </p>
 
 ---
 
 <p align="center">
-  <i>Outside of work, you'll probably find me writing poetry, travelling, or exploring something new. <br/> Thanks for visiting! Feel free to explore my repositories.</i>
-<br/>
-
+  <i>Outside of work, you'll probably find me writing poetry, travelling, or exploring something new.</i>
+  <br/><br/>
+  Thanks for visiting! ⭐
 </p>
