@@ -17,19 +17,7 @@
   </a>
   <img src="https://komarev.com/ghpvc/?username=dhakalmahima188&style=for-the-badge&color=blue&label=Profile+Views"/>
 </p>
-
 ---
-
-<h3 align="center">👩‍💻 About Me</h3>
-
-<p align="center">
-  🎓 M.Sc. Data Science student at TU Dortmund University<br/>
-  🔬 Graduate Research Assistant in Virtual Machining<br/>
-  💻 Working Student Software Engineer at Volkswagen Infotainment<br/>
-  🛠️ Interested in full-stack development, data engineering and deep learning<br/>
-  🧠 Currently exploring simulation-based inference and efficient time-series modeling<br/>
-  💬 Happy to talk about Python, PyTorch, software development, cloud technologies or poetry.
-</p>
 
 <h3 align="center">🧰 Tech Stack</h3>
 
