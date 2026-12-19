@@ -8,43 +8,6 @@
  M.Sc. Data Science student at TU Dortmund University. Working Student at Volkswagen Infotainment and Graduate Research Assistant
   in the Virtual Machining Research Group.
 </p>
-<!-- 
-<p align="center">
-  <a href="https://mahimadhakal18.com.np/">
-    <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/mahima-dhakal18/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:dhakalmahima18@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <!-- <img src="https://komarev.com/ghpvc/?username=dhakalmahima188&style=for-the-badge&color=blue&label=Profile+Views"/> -->
-</p>
-
----
-
-<h3 align="center">Tech & Tools</h3>
-
-<p align="center">
-  <sub>LANGUAGES & DEVELOPMENT</sub>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=python,js,cpp,c,r,nodejs,express,react,django,laravel&theme=dark"/>
-</p>
-
-<p align="center">
-  <sub>MACHINE LEARNING & DATA</sub>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,postgres,dynamodb,redis&theme=dark"/>
-</p>
-
-<p align="center">
-  <sub>CLOUD & DEVELOPER TOOLS</sub>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=aws,cloudflare,docker,git,github,vscode,postman&theme=dark"/>
-</p>
-
---- -->
 
 <h3 align="center">GitHub Activity</h3>
 
