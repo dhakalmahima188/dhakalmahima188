@@ -1,9 +1,9 @@
 
 <h1 align="center">Hey, I'm Mahima Dhakal 👋</h1>
 
-<p align="center">
+<!-- <p align="center">
    <i>Hopefully I can say curious by nature, an engineer by profession, and trying to explore something new.</i>
-</p>
+</p> -->
 <p align="center">
  M.Sc. Data Science student at TU Dortmund University. Working Student at Volkswagen Infotainment and Graduate Research Assistant
   in the Virtual Machining Research Group.
