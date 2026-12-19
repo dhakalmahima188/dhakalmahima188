@@ -8,7 +8,7 @@
  M.Sc. Data Science student at TU Dortmund University. Working Student at Volkswagen Infotainment and Graduate Research Assistant
   in the Virtual Machining Research Group.
 </p>
-
+<!-- 
 <p align="center">
   <a href="https://mahimadhakal18.com.np/">
     <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white"/>
@@ -44,7 +44,7 @@
   <img src="https://skillicons.dev/icons?i=aws,cloudflare,docker,git,github,vscode,postman&theme=dark"/>
 </p>
 
----
+--- -->
 
 <h3 align="center">GitHub Activity</h3>
 
