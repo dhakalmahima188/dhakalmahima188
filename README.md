@@ -3,8 +3,9 @@
 
 <p align="center">
    <i>Hopefully I can say curious by nature, an engineer by profession, and trying to explore something new.</i>
-
 </p>
+
+--
 
 <h3 align="center">GitHub Activity</h3>
 
