@@ -5,6 +5,12 @@
    <i>Hopefully I can say curious by nature, an engineer by profession, and trying to explore something new.</i>
 </p>
 
+[![Website](https://img.shields.io/badge/Website-mahimadhakal18.com.np-blue?style=flat-square)](https://mahimadhakal18.com.np)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/mahima-dhakal18)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail)](mailto:dhakalmahima18@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=dhakalmahima188&label=Profile%20views&color=0e75b6&style=flat-square)](https://github.com/dhakalmahima188)
+
+
 
 <h3 align="center">GitHub Activity</h3>
 
