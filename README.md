@@ -2,7 +2,7 @@
 <h1 align="center">Hey, I'm Mahima Dhakal 👋</h1>
 
 <p align="center">
-   <i>Hopefully, I can say, curious by nature, an engineer by profession, and trying to explore something new.</i>
+   <i>MSc Data Science student at TU Dortmund with 3+ years of production software engineering experience, specializing in backend systems, data pipelines, and AI integration.</i>
 </p>
 
 <p align="center">
