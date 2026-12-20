@@ -2,15 +2,14 @@
 <h1 align="center">Hey, I'm Mahima Dhakal 👋</h1>
 
 <p align="center">
-   <i>Hopefully I can say curious by nature, an engineer by profession, and trying to explore something new.</i>
+   <i>Hopefully, I can say, curious by nature, an engineer by profession, and trying to explore something new.</i>
 </p>
-<p align="center">
-
+<div align="center">
 [![Website](https://img.shields.io/badge/Website-mahimadhakal18.com.np-blue?style=flat-square)](https://mahimadhakal18.com.np)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/mahima-dhakal18)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail)](mailto:dhakalmahima18@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=dhakalmahima188&label=Profile%20views&color=0e75b6&style=flat-square)](https://github.com/dhakalmahima188)
-</p>
+</div>
 
 
 <h3 align="center">GitHub Activity</h3>
