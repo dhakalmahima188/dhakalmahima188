@@ -27,9 +27,7 @@
 <h3 align="center">Contribution Activity 🐍</h3>
 
 <p align="center">
-   <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dhakalmahima188&theme=github-compact&hide_border=true&area=true" alt="Activity Graph"/>
-</p>
+
   <img src="https://raw.githubusercontent.com/dhakalmahima188/dhakalmahima188/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
 </p>
 
