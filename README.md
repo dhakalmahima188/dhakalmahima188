@@ -33,5 +33,5 @@
 ---
 
 <p align="center">
-  <i>Outside of work, you'll probably find me writing poetry, travelling, or exploring something new. <br/> Thanks for visiting! Feel free to explore my repositories.</i>
+  <i>Thanks for visiting! Feel free to explore my repositories.</i>
 <br/>
