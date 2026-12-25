@@ -20,8 +20,8 @@
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dhakalmahima188&show_icons=true&theme=calm&hide_border=true&count_private=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhakalmahima188&layout=compact&theme=calm&hide_border=true&langs_count=8" alt="Top Languages"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=dhakalmahima188&show_icons=true&hide_border=true" alt="Mahima's GitHub Stats"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhakalmahima188&layout=compact&hide_border=true&langs_count=8" alt="Top Languages"/>
 </p>
 
 <h3 align="center">Contribution Activity 🐍</h3>
