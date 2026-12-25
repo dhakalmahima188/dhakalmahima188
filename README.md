@@ -4,7 +4,9 @@
 <p align="center">
    <i>MSc Data Science student at TU Dortmund with 3+ years of production software engineering experience, specializing in backend systems, data pipelines, and AI integration.</i>
 </p>
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header&text=Mahima%20Dhakal&fontSize=36&animation=fadeIn" alt="Header"/>
+</p>
 <p align="center">
   <a href="https://mahimadhakal18.com.np"><img src="https://img.shields.io/badge/Website-mahimadhakal18.com.np-blue?style=flat-square" alt="Website"/></a>
   <a href="https://linkedin.com/in/mahima-dhakal18"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" alt="LinkedIn"/></a>
