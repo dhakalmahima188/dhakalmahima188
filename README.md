@@ -1,11 +1,13 @@
 
 <h1 align="center">Hey, I'm Mahima Dhakal 👋</h1>
 
+
 <!-- <p align="center">
    <i>MSc Data Science student at TU Dortmund with 3+ years of production software engineering experience, specializing in backend systems, data pipelines, and AI integration.</i>
 </p> -->
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=4A90E2&center=true&vCenter=true&width=550&lines=MSc+Data+Science+Student+@+TU+Dortmund;Backend+Systems+%26+Data+Pipelines;AI+Integration+%26+Full-Stack+Engineering" alt="Typing SVG" />
+   
 </p>
 <p align="center">
   <a href="https://mahimadhakal18.com.np"><img src="https://img.shields.io/badge/Website-mahimadhakal18.com.np-blue?style=flat-square" alt="Website"/></a>
